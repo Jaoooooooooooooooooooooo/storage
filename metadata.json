@@ -1,0 +1,5 @@
+
+{
+  "name": "ContactHub - Gerenciador de Contatos",
+  "description": "Uma aplicação completa de gerenciamento de contatos com sistema de autenticação simulado, armazenamento local isolado por usuário e funcionalidades de importação/exportação de dados."
+}
